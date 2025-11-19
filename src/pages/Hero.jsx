@@ -6,7 +6,7 @@ import Bazuuu from "../assets/me.jpeg";
 // --- Configuration Data ---
 const userData = {
   name: "Nathan H. Developer",
-  title: "Full-Stack Software Engineer",
+  title: "A Software Developer",
   bio: "Passionate about building scalable applications, from pixel-perfect interfaces using React and Tailwind CSS to robust, secure APIs with Node.js and Express. Dedicated to continuous learning and delivering high-quality code. Ready for my next professional challenge.",
   resumeUrl: "/alex-j-developer-resume.pdf", // Replace with actual path
   email: "ndiranguh02@gmail.com",

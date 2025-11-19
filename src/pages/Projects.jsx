@@ -103,20 +103,30 @@ export default function Projects() {
       stack: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "React", "TailwindCSS"],
       image: proj3,
       link: "https://petpalke.vercel.app/",
-
+    },
+    {
       title: "Karathi Greenscape Company",
       description: "An e-commerce store for a wholesale plants and flower distributor.",
       fullDescription: "A fully functional e commerce website for Karathi GreenScape Company. Includes User Management and Authentication, Cart and Checkout, Client-side and Admin-side and so much more",
       stack: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Django", "React", "TailwindCSS", "REST API", "PostgreSQL" ],
       image: proj4,
-      link: "https://karathi-greenscape.vercel.app/",
-
+      link: "https://karathi-greenscape-company.vercel.app/",
+    },
+    {
       title: "Initial Portfolio",
       description: "My first portfolio design.",
       fullDescription: "A website to showcase my journey as a developer",
       stack: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Django", "React", "TailwindCSS", "REST API", "PostgreSQL" ],
       image: proj5,
-      link: "https://portfolio-nathan.vercel.app/",
+      link: "https://portfolio-nathan-lovat.vercel.app/",
+    },
+    {
+      title: "Current Portfolio",
+      description: "My portfolio redesigned.",
+      fullDescription: "A website to showcase my journey as a developer",
+      stack: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Django", "React", "TailwindCSS", "REST API", "PostgreSQL" ],
+      image: proj5,
+      link: "https://portfolio-nathan-lovat.vercel.app/",
     },
   ];
 
