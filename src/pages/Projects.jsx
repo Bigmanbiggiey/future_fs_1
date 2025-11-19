@@ -12,6 +12,7 @@ import proj2 from "../assets/project2-screenshot.JPG";
 import proj3 from "../assets/project-3.JPG";
 import proj4 from "../assets/project-4.JPG";
 import proj5 from "../assets/project-5.JPG";
+import proj6 from "../assets/project-6.JPG"
 
 // --- Custom Component for Description with Read More Toggle ---
 const ProjectInfo = ({ description, fullDescription, stack, link }) => {
@@ -125,8 +126,8 @@ export default function Projects() {
       description: "My portfolio redesigned.",
       fullDescription: "A website to showcase my journey as a developer",
       stack: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Django", "React", "TailwindCSS", "REST API", "PostgreSQL" ],
-      image: proj5,
-      link: "https://portfolio-nathan-lovat.vercel.app/",
+      image: proj6,
+      link: "https://nathan-codes.vercel.app/",
     },
   ];
 
